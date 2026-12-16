@@ -2,3 +2,5 @@ title: Workman Keyboard Layout
 description: The Layout Designed with Hands in Mind
 show_downloads: true
 theme: jekyll-theme-slate
+baseurl: ""
+url: "https://workmanlayout.org"
