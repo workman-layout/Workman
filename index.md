@@ -1,5 +1,5 @@
-<a href="//github.com/workman-layout/Workman/raw/gh-pages/images/workman_layout.png">
-<img src="//github.com/workman-layout/Workman/raw/gh-pages/images/workman_layout.png" alt="" /></a>
+<a href="{{ "/images/workman_layout.png" | relative_url }}">
+<img src="{{ "/images/workman_layout.png" | relative_url }}" alt="" /></a>
 
 # The Workman Keyboard Layout Philosophy
 
@@ -55,8 +55,8 @@ it’s the result of the awkwardness in switching to a different layout.
 So I kept on and while doing so, I  tried to analyze how my hands were
 moving and then the problem became clear to me.
 
-<a href="//github.com/workman-layout/Workman/raw/gh-pages/images/colemak_layout_21.png">
-<img src="//github.com/workman-layout/Workman/raw/gh-pages/images/colemak_layout_21.png" alt="" /></a>
+<a href="{{ "/images/colemak_layout_21.png" | relative_url }}">
+<img src="{{ "/images/colemak_layout_21.png" | relative_url }}" alt="" /></a>
 <br />*The Colemak keyboard layout*
 
 ## The Problem with Colemak
@@ -161,15 +161,15 @@ scale takes into consideration the position of the keys, the strength of
 and length of the fingers and the staggered nature of the keyboard.
 
 
-<a href="//github.com/workman-layout/Workman/raw/gh-pages/images/keyboard_graded1.png">
-<img src="//github.com/workman-layout/Workman/raw/gh-pages/images/keyboard_graded1.png" alt="" /></a>
+<a href="{{ "/images/keyboard_graded1.png" | relative_url }}">
+<img src="{{ "/images/keyboard_graded1.png" | relative_url }}" alt="" /></a>
 <br />*Keys graded based on strain/difficulty (Standard Keyboard)*
 
 Below is what it would be on an “matrix style” keyboard also
 known as “grid” keyboards.
 
-<a href="//github.com/workman-layout/Workman/raw/gh-pages/images/keyboard_graded_grid.png">
-<img src="//github.com/workman-layout/Workman/raw/gh-pages/images/keyboard_graded_grid.png" alt="" /></a>
+<a href="{{ "/images/keyboard_graded_grid.png" | relative_url }}">
+<img src="{{ "/images/keyboard_graded_grid.png" | relative_url }}" alt="" /></a>
 <br />*Keys graded based on strain/difficulty (matrix style Keyboard)*
 
 ## Introducing the Workman Keyboard Layout
@@ -178,16 +178,16 @@ I call it the Workman Keyboard Layout in honor of all who type on
 keyboards for a living. And considering that today is Labor Day, I think
 it’s perfectly fitting.
 
-<a href="//github.com/workman-layout/Workman/raw/gh-pages/images/workman_layout.png">
-<img src="//github.com/workman-layout/Workman/raw/gh-pages/images/workman_layout.png" alt="" /></a>
+<a href="{{ "/images/workman_layout.png" | relative_url }}">
+<img src="{{ "/images/workman_layout.png" | relative_url }}" alt="" /></a>
 <br />*The Workman Keyboard Layout*
 
 In Workman-P, the top-row numbers and symbols have
 been switched as well as the brace and brackets. It is great for
 programmers as well as system administrators.
 
-<a href="//github.com/workman-layout/Workman/raw/gh-pages/images/workman_p.png">
-<img src="//github.com/workman-layout/Workman/raw/gh-pages/images/workman_p.png" alt="" /></a>
+<a href="{{ "/images/workman_p.png" | relative_url }}">
+<img src="{{ "/images/workman_p.png" | relative_url }}" alt="" /></a>
 <br />*Workman for Programmers*
 
 ## Pros and Cons
@@ -222,8 +222,8 @@ On Workman, the most often used keys are evenly and pleasantly distributed
 inside the natural range of motion of the fingers. It’s even better
 on a matrix style keyboard.
 
-<a href="//github.com/workman-layout/Workman/raw/gh-pages/images/usage-viz-grid2.png">
-<img src="//github.com/workman-layout/Workman/raw/gh-pages/images/usage-viz-grid2.png" alt="" /></a>
+<a href="{{ "/images/usage-viz-grid2.png" | relative_url }}">
+<img src="{{ "/images/usage-viz-grid2.png" | relative_url }}" alt="" /></a>
 
 ### % Usage of the Two Middle Columns
 
@@ -249,8 +249,8 @@ Below are some tests using popular books taken from Project Gutenberg:
 
 ### Don Quixote (English)
 
-<a href="//github.com/workman-layout/Workman/raw/gh-pages/images/don-quixote.png">
-<img src="//github.com/workman-layout/Workman/raw/gh-pages/images/don-quixote.png" alt="" /></a>
+<a href="{{ "/images/don-quixote.png" | relative_url }}">
+<img src="{{ "/images/don-quixote.png" | relative_url }}" alt="" /></a>
 
 #### Distance
 
@@ -425,32 +425,32 @@ sideways 154,975 times less than on Colemak.** *Dvorak is at
 308,533 (13%) and QWERTY is at 512,568 (22%).*
 
 ### Adventures of Huckleberry Finn
-<a href="//github.com/workman-layout/Workman/raw/gh-pages/images/huck-finn1.png">
-<img src="//github.com/workman-layout/Workman/raw/gh-pages/images/huck-finn1.png" alt="" /></a>
+<a href="{{ "/images/huck-finn1.png" | relative_url }}">
+<img src="{{ "/images/huck-finn1.png" | relative_url }}" alt="" /></a>
 
 ### Adventures of Tom Sawyer
-<a href="//github.com/workman-layout/Workman/raw/gh-pages/images/tomsawyer1.png">
-<img src="//github.com/workman-layout/Workman/raw/gh-pages/images/tomsawyer1.png" alt="" /></a>
+<a href="{{ "/images/tomsawyer1.png" | relative_url }}">
+<img src="{{ "/images/tomsawyer1.png" | relative_url }}" alt="" /></a>
 
 ### War of the Worlds
-<a href="//github.com/workman-layout/Workman/raw/gh-pages/images/warofworlds1.png">
-<img src="//github.com/workman-layout/Workman/raw/gh-pages/images/warofworlds1.png" alt="" /></a>
+<a href="{{ "/images/warofworlds1.png" | relative_url }}">
+<img src="{{ "/images/warofworlds1.png" | relative_url }}" alt="" /></a>
 
 ### Moby Dick
-<a href="//github.com/workman-layout/Workman/raw/gh-pages/images/moby-dick1.png">
-<img src="//github.com/workman-layout/Workman/raw/gh-pages/images/moby-dick1.png" alt="" /></a>
+<a href="{{ "/images/moby-dick1.png" | relative_url }}">
+<img src="{{ "/images/moby-dick1.png" | relative_url }}" alt="" /></a>
 
 ### The Republic by Plato
-<a href="//github.com/workman-layout/Workman/raw/gh-pages/images/therepublic1.png">
-<img src="//github.com/workman-layout/Workman/raw/gh-pages/images/therepublic1.png" alt="" /></a>
+<a href="{{ "/images/therepublic1.png" | relative_url }}">
+<img src="{{ "/images/therepublic1.png" | relative_url }}" alt="" /></a>
 
 ### The Adventures of Sherlock Holmes
-<a href="//github.com/workman-layout/Workman/raw/gh-pages/images/sherlock-holmes1.png">
-<img src="//github.com/workman-layout/Workman/raw/gh-pages/images/sherlock-holmes1.png" alt="" /></a>
+<a href="{{ "/images/sherlock-holmes1.png" | relative_url }}">
+<img src="{{ "/images/sherlock-holmes1.png" | relative_url }}" alt="" /></a>
 
 ### All the Books Combined
-<a href="//github.com/workman-layout/Workman/raw/gh-pages/images/total.png">
-<img src="//github.com/workman-layout/Workman/raw/gh-pages/images/total.png" alt="" /></a>
+<a href="{{ "/images/total.png" | relative_url }}">
+<img src="{{ "/images/total.png" | relative_url }}" alt="" /></a>
 
 I encourage you to do your own testing and analysis. Note
 that different keyboard testers will give different results as
