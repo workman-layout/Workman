@@ -22,12 +22,12 @@ Read the full [philosophy and test results](https://workmanlayout.org) for the d
 
 Workman is a keyboard layout created by [OJ Bucao](https://workmanlayout.org). This repository collects ready-to-use implementations of the layout for many operating systems, window systems, and hardware keyboards.
 
-Two variants are provided:
+Two official layouts are provided:
 
-| Variant | Description |
+| Layout | Description |
 | --- | --- |
 | **Workman** | The standard layout. |
-| **Workman-P** | A variant tuned for programmers, with the number row producing symbols by default. |
+| **Workman-P** | A variant of Workman tuned for programmers, with the number row producing symbols by default. |
 
 ## Installation
 
