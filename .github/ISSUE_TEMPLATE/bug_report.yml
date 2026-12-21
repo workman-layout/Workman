@@ -1,6 +1,6 @@
 name: Bug report
 description: A key is wrong, an install fails, or a layout misbehaves.
-labels: [bug]
+labels: [bug, triage]
 body:
   - type: dropdown
     id: layout
@@ -15,23 +15,14 @@ body:
   - type: input
     id: platform
     attributes:
-      label: Platform and version
-      description: For example macOS 14, Windows 11, Ubuntu 24.04 (Wayland).
+      label: Platform and versions
+      description: For example macOS 14, Windows 11, Ubuntu 24.04 with GNOME on Wayland.
     validations:
       required: true
-  - type: input
-    id: files
-    attributes:
-      label: Files or installer used
-      description: For example mac/Workman.bundle, windows/pkl/workman, xorg/workman.
   - type: textarea
     id: what-happened
     attributes:
       label: What happened
-      description: Which key or step, what you expected, and what you got.
+      description: The key or step, what you expected, and what you got.
     validations:
       required: true
-  - type: textarea
-    id: steps
-    attributes:
-      label: Steps to reproduce

@@ -1,14 +1,40 @@
 # Install once with: pre-commit install
 # Run on everything with: pre-commit run --all-files
 #
-# Only a local hook, so there is nothing to download. Whitespace and
-# end-of-file fixers are left out on purpose: they would rewrite layout files.
+# Python hooks run on the version in .python-version (pyenv, uv and CI read
+# that file; pre-commit does not, so keep default_language_version in sync).
+#
+# Whitespace and end-of-file fixers are left out on purpose: they would
+# rewrite layout files.
+default_language_version:
+  python: python3.14
+
 repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-merge-conflict
+      - id: check-case-conflict
+      - id: check-yaml
+      - id: detect-private-key
+      - id: check-added-large-files
+        args: [--maxkb=1024]
+        exclude: ^windows/installer/
+      - id: mixed-line-ending
+        args: [--fix=no]
+        exclude: ^(windows/|mac/Workman\.bundle/Contents/Resources/.*\.(icns|png)$)
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.8
+    hooks:
+      - id: ruff-check
+      - id: ruff-format
+
   - repo: local
     hooks:
       - id: validate-layouts
         name: validate layout files
-        entry: python3 scripts/validate.py
-        language: system
+        entry: python scripts/validate.py
+        language: python
         pass_filenames: false
         files: ^(mac/|openbsd_console/|scripts/validate\.py$)

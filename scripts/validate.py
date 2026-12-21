@@ -9,6 +9,7 @@ Checks:
 Run from the repo root: python3 scripts/validate.py
 Exits non-zero if any check fails.
 """
+
 import re
 import subprocess
 import sys
@@ -64,9 +65,7 @@ def check_plist(path):
 
 
 def check_shell(path):
-    result = subprocess.run(
-        ["bash", "-n", str(path)], capture_output=True, text=True
-    )
+    result = subprocess.run(["bash", "-n", str(path)], capture_output=True, text=True)
     if result.returncode != 0:
         return [f"{path.relative_to(ROOT)}: bash -n failed: {result.stderr.strip()}"]
     return []

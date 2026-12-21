@@ -1,0 +1,27 @@
+name: User story
+description: A planned piece of work, for the project board.
+labels: [triage]
+body:
+  - type: textarea
+    id: story
+    attributes:
+      label: Story
+      description: Use the form "As a ..., I want ..., so that ...".
+      placeholder: "**As a** Linux user, **I want** ..., **so that** ..."
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Acceptance criteria
+      description: A checklist of what must be true when this is done.
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+  - type: input
+    id: related
+    attributes:
+      label: Related issues and pull requests
+      description: For example #76, #91.
