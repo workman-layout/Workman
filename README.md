@@ -6,7 +6,7 @@
 
 ## Why Workman?
 
-Layouts like Colemak and Dvorak cut finger travel by packing frequent letters onto the home row. This pushes a lot of typing onto the two middle columns and makes the index fingers and wrists twist sideways. Typing "HE" on Colemak is the example, since H sits to the right of N and E. Workman instead places keys by how comfortable they are to reach within the hand's natural range of motion, not only by row.
+Layouts like Colemak and Dvorak cut finger travel by packing frequent letters onto the home row. This pushes a lot of typing onto the two middle columns and makes the index fingers and wrists twist sideways. Typing "HE" on Colemak is the example, since H sits to the left of N and E. Workman instead places keys by how comfortable they are to reach within the hand's natural range of motion, not only by row.
 
 - **Less lateral movement.** The two middle columns carry about 6% of keystrokes on Workman. Colemak carries 12%, Dvorak 14%, and QWERTY 22%.
 - **Less load on the right pinky.** About 9% of keystrokes, compared with 11% on Colemak and Dvorak.
