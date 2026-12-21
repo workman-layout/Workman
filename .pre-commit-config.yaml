@@ -1,0 +1,14 @@
+# Install once with: pre-commit install
+# Run on everything with: pre-commit run --all-files
+#
+# Only a local hook, so there is nothing to download. Whitespace and
+# end-of-file fixers are left out on purpose: they would rewrite layout files.
+repos:
+  - repo: local
+    hooks:
+      - id: validate-layouts
+        name: validate layout files
+        entry: python3 scripts/validate.py
+        language: system
+        pass_filenames: false
+        files: ^(mac/|openbsd_console/|scripts/validate\.py$)

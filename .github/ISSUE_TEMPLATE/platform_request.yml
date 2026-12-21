@@ -1,0 +1,20 @@
+name: Platform or variant request
+description: Ask for a new platform port or a layout variant.
+labels: [enhancement]
+body:
+  - type: input
+    id: target
+    attributes:
+      label: Platform, keyboard or variant
+      description: For example ARM64 Windows installer, QMK, UK layout.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it is needed
+  - type: textarea
+    id: help
+    attributes:
+      label: Can you help?
+      description: Willing to test, or to send a pull request?
