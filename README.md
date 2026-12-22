@@ -53,6 +53,10 @@ Layout files are organized by platform:
 
 Contributions are welcome, especially ports to new platforms. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Website
+
+The [workmanlayout.org](https://workmanlayout.org) website is maintained on the [`gh-pages`](../../tree/gh-pages) branch.
+
 ## License
 
 The Workman layout is free to use and implement. Attribution to OJ Bucao is requested, and the name "Workman" is reserved. See [LICENSE](LICENSE) for the full terms.
