@@ -2,7 +2,7 @@
 
 **An alternative keyboard layout designed for comfort, with less lateral finger movement and balanced hand usage.**
 
-![Workman layout](workman_layout.png)
+![Workman layout](workman_layout.svg)
 
 ## Why Workman?
 
