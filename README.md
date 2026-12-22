@@ -4,6 +4,8 @@
 
 ![Workman layout](workman_layout.svg)
 
+When learning cold-turkey, try printing the included keyboard image as a desk reference.
+
 ## Why Workman?
 
 Layouts like Colemak and Dvorak cut finger travel by packing frequent letters onto the home row. This pushes a lot of typing onto the two middle columns and makes the index fingers and wrists twist sideways. Typing "HE" on Colemak is the example, since H sits to the left of N and E. Workman instead places keys by how comfortable they are to reach within the hand's natural range of motion, not only by row.
@@ -61,8 +63,6 @@ The [workmanlayout.org](https://workmanlayout.org) website is maintained on the 
 
 The Workman layout is free to use and implement. Attribution to OJ Bucao is requested, and the name "Workman" is reserved. See [LICENSE](LICENSE) for the full terms.
 
-## Acknowledgments
+## Attribution
 
-- **OJ Bucao**, creator of the Workman layout.
-- **David Norman**, for fixing and maintaining the key mapping files.
-- All [contributors](https://github.com/workman-layout/Workman/graphs/contributors) who have ported the layout to new platforms.
+See [ATTRIBUTION.md](ATTRIBUTION.md) for acknowledgments and credits.
