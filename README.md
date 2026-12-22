@@ -12,9 +12,9 @@ Layouts like Colemak and Dvorak cut finger travel by packing frequent letters on
 - **Less load on the right pinky.** About 9% of keystrokes, compared with 11% on Colemak and Dvorak.
 - **Balanced hands.** Load is split about 50/50 between left and right.
 - **Low finger travel.** It's slightly lower than Colemak in the author's book-text tests.
-- **Familiar.** Only 21 letters move from QWERTY, and Z, X, C, and V stay reachable with one hand.
+- **Familiar.** Only 21 keys move from QWERTY, and Z, X, C, and V stay reachable with one hand.
 
-**Trade-offs:** 21 letters move, compared with 17 for Colemak. C and V shift slightly to the right. The left ring finger carries a bit more load. Workman also has a somewhat higher same-finger rate than Colemak.
+**Trade-offs:** 21 keys move, compared with 17 for Colemak. C and V shift slightly to the right. The left ring finger carries a bit more load. Workman also has a somewhat higher same-finger rate than Colemak. It is also worth mentioning that the layout is not included by default in many places, so you will usually need to install it.
 
 Read the full [philosophy and test results](https://workmanlayout.org) for the details.
 
