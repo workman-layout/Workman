@@ -1,6 +1,0 @@
-# Ruff settings for scripts/. Pinning them here keeps local runs and CI the same,
-# whatever a contributor has in their own ruff config.
-line-length = 88
-
-[lint]
-select = ["E", "F", "I", "B", "UP"]
