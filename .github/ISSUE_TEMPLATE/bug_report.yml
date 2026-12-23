@@ -1,0 +1,28 @@
+name: Bug report
+description: A key is wrong, an install fails, or a layout misbehaves.
+labels: [bug, triage]
+body:
+  - type: dropdown
+    id: layout
+    attributes:
+      label: Layout
+      options:
+        - Workman
+        - Workman-P
+        - Other variant (describe below)
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform and versions
+      description: For example macOS 14, Windows 11, Ubuntu 24.04 with GNOME on Wayland.
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: The key or step, what you expected, and what you got.
+    validations:
+      required: true
