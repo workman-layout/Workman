@@ -15,8 +15,8 @@ Run and report the result of:
 make validate
 ```
 
-This is what CI runs (`.github/workflows/validate.yml`). It needs bash, `xmllint` and
-awk. It covers:
+This is what CI runs (`.github/workflows/validate.yml`). It needs bash, awk and `xmllint`
+(`libxml2-utils` on Debian and Ubuntu). It covers:
 
 - `mac/` `.keylayout` and `.plist` files are well-formed XML.
 - No key code appears twice in one `<keyMap>` (assumes one `<key>` per line).

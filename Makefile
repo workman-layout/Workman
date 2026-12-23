@@ -1,5 +1,5 @@
 # Checks that CI runs on every pull request. Run `make validate` to reproduce it locally.
-# Needs bash, xmllint (preinstalled on macOS and on GitHub's Ubuntu runners) and awk.
+# Needs bash, awk and xmllint (preinstalled on macOS; `apt install libxml2-utils` on Debian/Ubuntu).
 # Some layout file names contain spaces, so file lists are read null-delimited.
 
 SHELL := bash
@@ -14,6 +14,7 @@ validate: validate-xml validate-keycodes validate-shell
 # .keylayout files write backspace as &#x0008;, which strict XML 1.0 forbids. Apple's
 # tools accept it, so swap control character references for a placeholder before parsing.
 validate-xml:
+	@command -v xmllint >/dev/null || { echo "error: xmllint not found (apt install libxml2-utils)"; exit 1; }
 	@test -d $(KEYLAYOUT_DIR) || { echo "error: $(KEYLAYOUT_DIR) not found; run from the repo root"; exit 1; }
 	@fail=0; \
 	while IFS= read -r -d '' f; do \
