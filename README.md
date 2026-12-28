@@ -4,21 +4,17 @@
 
 ![Workman layout](workman_layout.svg)
 
-When learning cold-turkey, try printing the included keyboard image as a desk reference.
-
 ## Why Workman?
 
-Layouts like Colemak and Dvorak cut finger travel by packing frequent letters onto the home row. This pushes a lot of typing onto the two middle columns and makes the index fingers and wrists twist sideways. Typing "HE" on Colemak is the example, since H sits to the left of N and E. Workman instead places keys by how comfortable they are to reach within the hand's natural range of motion, not only by row.
+Layouts like Colemak and Dvorak cut finger travel by packing frequent letters onto the home row. This pushes a lot of typing onto the two middle columns and makes the index fingers and wrists twist sideways. For example, typing "HE" on Colemak is awkward, since H sits to the left of N and E. Workman instead places keys by how comfortable they are to reach within the hand's natural range of motion, not only by row.
 
 - **Less lateral movement.** The two middle columns carry about 6% of keystrokes on Workman. Colemak carries 12%, Dvorak 14%, and QWERTY 22%.
 - **Less load on the right pinky.** About 9% of keystrokes, compared with 11% on Colemak and Dvorak.
 - **Balanced hands.** Load is split about 50/50 between left and right.
-- **Low finger travel.** It's slightly lower than Colemak in the author's book-text tests.
-- **Familiar.** Only 21 keys move from QWERTY, and Z, X, C, and V stay reachable with one hand.
+- **Low finger travel.** Total finger travel is slightly lower than Colemak.
+- **Keeps common shortcuts.** Z, X, C, and V stay on the left hand, so common shortcuts remain easy to hit with one hand.
 
-**Trade-offs:** 21 keys move, compared with 17 for Colemak. C and V shift slightly to the right. The left ring finger carries a bit more load. Workman also has a somewhat higher same-finger rate than Colemak. It is also worth mentioning that the layout is not included by default in many places, so you will usually need to install it.
-
-Read the full [philosophy and test results](https://workmanlayout.org) for the details.
+Read the full [philosophy](https://workmanlayout.org) for the details.
 
 ## Overview
 
@@ -63,6 +59,8 @@ The [workmanlayout.org](https://workmanlayout.org) website is maintained on the 
 
 The Workman layout is free to use and implement. Attribution to OJ Bucao is requested, and the name "Workman" is reserved. See [LICENSE](LICENSE) for the full terms.
 
-## Attribution
+## Acknowledgments
 
-See [ATTRIBUTION.md](ATTRIBUTION.md) for acknowledgments and credits.
+- **OJ Bucao**, creator of the Workman layout.
+- **David Norman**, for fixing and maintaining the key mapping files.
+- All [contributors](https://github.com/workman-layout/Workman/graphs/contributors) who have ported the layout to new platforms.

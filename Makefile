@@ -1,5 +1,5 @@
 KEYIMAGE_PKG := github.com/workman-layout/workman-tools/keyimage/cmd
-KEYIMAGE_REF := cf3acc9a0380c84ecfde40b1bea450d3df14a71a
+KEYIMAGE_REF := v1.0.0
 
 .PHONY: all
 
