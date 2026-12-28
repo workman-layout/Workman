@@ -1,12 +1,34 @@
 # Workman Keyboard Layout
 
-**An alternative keyboard layout designed for comfort, with less lateral finger movement and balanced hand usage.**
+**An alternative keyboard layout designed for comfort, less lateral finger
+movement, and balanced hand usage.**
 
 ![Workman layout](workman_layout.svg)
 
+## Overview
+
+Workman is a keyboard layout created by [OJ Bucao](https://workmanlayout.org).
+This repository collects ready-to-use implementations of the layout for many
+operating systems, window systems, and hardware keyboards.
+
+Two official layouts are provided:
+
+| Layout | Description |
+| --- | --- |
+| **Workman** | The standard layout. |
+| **Workman-P** | A variant of Workman tuned for programmers, with the number row producing symbols by default. |
+
+The [workmanlayout.org](https://workmanlayout.org) website is maintained on the
+[`gh-pages`](../../tree/gh-pages) branch.
+
 ## Why Workman?
 
-Layouts like Colemak and Dvorak cut finger travel by packing frequent letters onto the home row. This pushes a lot of typing onto the two middle columns and makes the index fingers and wrists twist sideways. For example, typing "HE" on Colemak is awkward, since H sits to the left of N and E. Workman instead places keys by how comfortable they are to reach within the hand's natural range of motion, not only by row.
+Layouts like Colemak and Dvorak cut finger travel by packing frequent letters
+onto the home row. This pushes a lot of typing onto the two middle columns and
+makes the index fingers and wrists twist sideways. For example, typing "HE" on
+Colemak is awkward, since H sits to the left of N and E. Workman instead places
+keys by how comfortable they are to reach within the hand's natural range of
+motion, not only by row.
 
 - **Less lateral movement.** The two middle columns carry about 6% of keystrokes on Workman. Colemak carries 12%, Dvorak 14%, and QWERTY 22%.
 - **Less load on the right pinky.** About 9% of keystrokes, compared with 11% on Colemak and Dvorak.
@@ -15,17 +37,6 @@ Layouts like Colemak and Dvorak cut finger travel by packing frequent letters on
 - **Keeps common shortcuts.** Z, X, C, and V stay on the left hand, so common shortcuts remain easy to hit with one hand.
 
 Read the full [philosophy](https://workmanlayout.org) for the details.
-
-## Overview
-
-Workman is a keyboard layout created by [OJ Bucao](https://workmanlayout.org). This repository collects ready-to-use implementations of the layout for many operating systems, window systems, and hardware keyboards.
-
-Two official layouts are provided:
-
-| Layout | Description |
-| --- | --- |
-| **Workman** | The standard layout. |
-| **Workman-P** | A variant of Workman tuned for programmers, with the number row producing symbols by default. |
 
 ## Installation
 
@@ -51,16 +62,13 @@ Layout files are organized by platform:
 
 Contributions are welcome, especially ports to new platforms. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Website
-
-The [workmanlayout.org](https://workmanlayout.org) website is maintained on the [`gh-pages`](../../tree/gh-pages) branch.
-
-## License
-
-The Workman layout is free to use and implement. Attribution to OJ Bucao is requested, and the name "Workman" is reserved. See [LICENSE](LICENSE) for the full terms.
-
 ## Acknowledgments
 
 - **OJ Bucao**, creator of the Workman layout.
 - **David Norman**, for fixing and maintaining the key mapping files.
 - All [contributors](https://github.com/workman-layout/Workman/graphs/contributors) who have ported the layout to new platforms.
+
+## License
+
+The Workman layout is free to use and implement. See [LICENSE](LICENSE) for the
+full terms.
