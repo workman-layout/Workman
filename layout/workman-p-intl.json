@@ -1,6 +1,6 @@
 {
   "attribution": "The Workman Keyboard Layout created by OJ Bucao. <https://workmanlayout.org>",
-  "name": "Workman-P-intl (xorg design)",
+  "name": "Workman-P-intl",
   "extends": "workman-p",
   "levels": 4,
   "keys": {

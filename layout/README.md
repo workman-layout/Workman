@@ -11,9 +11,9 @@ rest of the repo can be compared with it.
 | --- | --- |
 | `workman.json` | Workman: every key with its `base` and `shift` character. |
 | `workman-p.json` | Workman-P: `"extends": "workman"` plus only the keys that differ. |
-| `workman-p-xorg.json` | Workman-P plus the AltGr characters of the `workman-p` block in `xorg/workman-p`. |
-| `workman-intl-xorg.json` | International extension, xorg design: the `workman-intl` block in `xorg/workman`. |
-| `workman-p-intl-xorg.json` | The same for Workman-P: the `workman-p-intl` block in `xorg/workman-p`. |
+| `workman-p-umlauts.json` | Workman-P plus German umlauts, ß and € on AltGr: the `workman-p` block in `xorg/workman-p`. |
+| `workman-intl.json` | International extension, xorg design: the `workman-intl` block in `xorg/workman`. |
+| `workman-p-intl.json` | The same for Workman-P: the `workman-p-intl` block in `xorg/workman-p`. |
 | `workman-deadkeys.json` | International extension, older dead-key design, taken from `xfree86/workman`. |
 | `workman-p-deadkeys.json` | Workman-P with that same layer. |
 

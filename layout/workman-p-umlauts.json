@@ -1,6 +1,6 @@
 {
   "attribution": "The Workman Keyboard Layout created by OJ Bucao. <https://workmanlayout.org>",
-  "name": "Workman-P (xorg design): AltGr umlauts, ß and EuroSign",
+  "name": "Workman-P with AltGr umlauts, ß and €",
   "extends": "workman-p",
   "levels": 4,
   "keys": {
