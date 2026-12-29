@@ -1,0 +1,28 @@
+# The Workman Keyboard Layout created by OJ Bucao. <https://workmanlayout.org>
+#
+# Spike for upstream #105: can a GitHub Windows runner build the keyboard DLLs from the
+# .klc sources? Runs only on pushes to this branch. Not meant to be merged as it is.
+name: Windows build spike
+
+on:
+  push:
+    branches: [spike/windows-build]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the DLLs from .klc
+        run: ./windows/ci/build-dlls.ps1 -OutDir out
+      - name: Load the amd64 DLLs into Windows and check every key
+        run: ./windows/ci/test-dlls.ps1 -BuiltDir out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: keyboard-dlls
+          path: out
+          retention-days: 7
