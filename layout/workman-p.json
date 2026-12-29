@@ -1,0 +1,17 @@
+{
+  "attribution": "The Workman Keyboard Layout created by OJ Bucao. <https://workmanlayout.org>",
+  "name": "Workman-P",
+  "extends": "workman",
+  "keys": {
+    "AE01": { "base": "!", "shift": "1" },
+    "AE02": { "base": "@", "shift": "2" },
+    "AE03": { "base": "#", "shift": "3" },
+    "AE04": { "base": "$", "shift": "4" },
+    "AE05": { "base": "%", "shift": "5" },
+    "AE06": { "base": "^", "shift": "6" },
+    "AE07": { "base": "&", "shift": "7" },
+    "AE08": { "base": "*", "shift": "8" },
+    "AE09": { "base": "(", "shift": "9" },
+    "AE10": { "base": ")", "shift": "0" }
+  }
+}

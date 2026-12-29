@@ -1,0 +1,27 @@
+{
+  "attribution": "The Workman Keyboard Layout created by OJ Bucao. <https://workmanlayout.org>",
+  "name": "Workman-P (xorg design): AltGr umlauts, ß and EuroSign",
+  "extends": "workman-p",
+  "levels": 4,
+  "keys": {
+    "AE04": {
+      "altgr": "€"
+    },
+    "AD08": {
+      "altgr": "ü",
+      "altgr_shift": "Ü"
+    },
+    "AC01": {
+      "altgr": "ä",
+      "altgr_shift": "Ä"
+    },
+    "AC02": {
+      "altgr": "ß",
+      "altgr_shift": "ẞ"
+    },
+    "AC09": {
+      "altgr": "ö",
+      "altgr_shift": "Ö"
+    }
+  }
+}
